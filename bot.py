@@ -27,7 +27,7 @@ from aiogram.types import InlineKeyboardMarkup, InlineKeyboardButton, WebAppInfo
 # CONFIG
 # ==========================================================
 
-API_TOKEN = os.getenv("BOT_TOKEN", "8528803929:AAHTyrVXHv-dMqp5CNcCF1jDzh1_chCc-yk")
+API_TOKEN = os.getenv("BOT_TOKEN", "8528803929:AAFtq2sZe16-wQki5qty6f2gahGfWWk_Ivo")
 BACKEND_URL = os.getenv("BACKEND_URL", "https://hr-production-40ae.up.railway.app")
 WEBAPP_URL = os.getenv("WEBAPP_URL", "https://charismatic-upliftment-production-acfc.up.railway.app")
 
